@@ -224,7 +224,7 @@ export function Welcome() {
 
       <header className="ub-hero">
         <div className="ub-wrap">
-          <h1>Union Bank Trainee Bootcamp</h1>
+          <h1>Union Bank Trainee Bootcamp Group 3</h1>
           <p>Follow your cohort’s progress, see who is active this week, and check your own modules and attendance in one place.</p>
           <div className="ub-meta">
             <span>Cohort <b>{COHORT.name}</b></span>
